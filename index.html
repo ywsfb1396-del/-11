@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+          <title>shopping cart</title>
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/all.css">
+        <meta charset="UTF-8" />
+    </head>
+    <body>
+        <header>
+            <div class="header-content">
+                <a href="index.html" class="brand"><img src="img/1 (2).png"></a>
+               <nav>
+                 <ul id="links">
+                     <li class="li1"><a href="login.html">Login</a></li>
+                     <li class="li2"><a href="register.html">Register</a></li> 
+                 </ul>
+                 <ul id="user-info">
+                    <p id="p1">Hello,</p>
+                    <li><a href="#" id="user"></a></li>
+                    <li class="shopping-cart">
+                     <i class="fas fa-shopping-cart"></i>
+                     <span class="badge"></span>
+                     <div class="carts-products">
+                        <div></div>
+                        <a href="cartproducts.html">view All products</a>
+                     </div>
+                    </li>
+                    <li><a href="#" id="logout">Log ougt</a></li>
+                 </ul>
+             </nav>
+            </div>
+        </header>
+        <!-- ///////////////////////////////////////////////////// -->
+         <div class="search-box">
+
+    <select id="searchType">
+        <option value="name">Search by Product Name</option>
+        <option value="price">Search by Price</option>
+    </select>
+
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Search..."
+    >
+
+    <button id="searchBtn">Search</button>
+
+</div>
+
+
+<div id="products"></div>
+        <!--/////////////////////////////////////////////////////////////////  -->
+       <section class="home">
+           <div class="contair">
+              <div class="products">
+                <div class="products-item">
+                    <img class="products-item-img" src="img/Honer400pro.webp" alt="">
+                    <div class="products-item-desc">
+                        <h2>Honer400pro</h2>
+                        <p>this New2026</p>
+                        <span>color : black</span>
+                    </div>
+                    <div class="poducts-item-action">
+                        <button class="Add-to-cart">Add to cart</button>
+                        <i class="fa-regular fa-heart fav"></i>
+                    </div>
+                </div>
+                 <!--///////////////////////////////////////////////////////////////////////-->
+                 <!-- <div class="products-item">
+                    <img class="products-item-img" src="img/Apple Watch Series 9 .jpg" alt="">
+                    <div class="products-item-desc">
+                        <h2>Apple Watch Series 9 </h2>
+                        <p>this New2026</p>
+                        <span>color : blue</span>
+                    </div>
+                    <div class="poducts-item-action">
+                        <button class="Add-to-cart">Add to cart</button>
+                        <i class="fa-regular fa-heart fav"></i>
+                    </div>
+                </div>
+               
+                 <div class="products-item">
+                    <img class="products-item-img" src="img/Dell Notebook.jpg" alt="">
+                    <div class="products-item-desc">
+                        <h2>Dell Notebook</h2>
+                        <p>this New2026</p>
+                        <span>color : red</span>
+                    </div>
+                    <div class="poducts-item-action">
+                        <button class="Add-to-cart">Add to cart</button>
+                        <i class="fa-regular fa-heart fav"></i>
+                    </div>
+                </div>
+               
+                 <div class="products-item">
+                    <img class="products-item-img" src="img/samsung galaxy buds 3 pro.webp" alt="">
+                    <div class="products-item-desc">
+                        <h2>samsung galaxy buds 3 pro</h2>
+                        <p>this New2026</p>
+                        <span>color : yellow</span>
+                    </div>
+                    <div class="poducts-item-action">
+                        <button class="Add-to-cart">Add to cart</button>
+                        <i class="fa-regular fa-heart fav"></i>
+                    </div>
+                </div>
+                
+                 <div class="products-item">
+                    <img class="products-item-img" src="img/iphone 15 pro max.jpg" alt="">
+                    <div class="products-item-desc">
+                        <h2>iphone 15 pro max</h2>
+                        <p>this New2026</p>
+                        <span>color : white</span>
+                    </div>
+                    <div class="poducts-item-action">
+                        <button class="Add-to-cart">Add to cart</button>
+                        <i class="fa-regular fa-heart fav"></i>
+                    </div>
+                </div>
+                
+                   <div class="products-item">
+                    <img class="products-item-img" src="img/iphone 14 pro max.webp" alt="">
+                    <div class="products-item-desc">
+                        <h2>iphone 14 pro max</h2>
+                        <p>this New2026</p>
+                        <span>color : brown</span>
+                    </div>
+                    <div class="poducts-item-action">
+                        <button class="Add-to-cart">Add to cart</button>
+                        <i class="fa-regular fa-heart fav"></i>
+                    </div>
+                </div> -->
+                <!-- //////////////////////////////////////////////////////////////////////////// -->
+              </div><!--products-->
+           </div><!--contiar-->
+        </section>
+        <script src="js/script.js"></script>
+    </body>
+</html>

@@ -1,0 +1,312 @@
+
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.container{
+    width: 80%;
+    margin: auto;
+}
+header{
+    height: 100px;
+    background-color: #e9edc9;
+    padding: 10px 50px;
+}
+.header-content{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.header-content  .brand img{
+    width: 180px;
+    height: 95px;
+    /* font-size: 32px; */
+    /* text-decoration: none; */
+    /* color: white; */
+}
+nav ul{
+    display: flex;
+    list-style: none;
+}
+nav li a{
+    display: block;
+    text-decoration: none;
+    /* color: red; */
+    min-width: 80px;
+    padding: 5px;
+    margin: 0px 5px;
+}
+nav .li1 a{
+    color: blue;
+    width: 20px;
+    height: 35px;
+    border-radius: 5px;
+    text-align: center;
+    border: 3px solid blue;
+}
+nav .li1 a:hover{
+    background-color: blue;
+    color: #fff;
+}
+nav .li2 a{
+    color: green;
+    width: 20px;
+    height: 35px;
+    border-radius: 5px;
+    text-align: center;
+    border: 3px solid green;
+}
+nav .li2 a:hover{
+    background-color: green;
+    color: #fff;
+}
+
+.section-form{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 65%;
+    text-align: center;
+    background-color: rgb(241, 241, 241);
+    padding: 20px;
+}
+.section-form form .p1{
+    margin-right: 770px;
+}
+.section-form form .p3 , .p4{
+    margin-right: 800px;
+}
+
+.section-form form .p2{
+    margin-right: 770px;
+}
+.section-form form input{
+    /* display: block; */
+    /* width: 50%; */
+    margin: 5px 0px;
+    height: 30px;
+    border: 1px solid #ddd;
+    padding: 5px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    outline: none;
+}
+.section-form form #email , #password{
+    display: block;
+    width: 100%;
+    height: 40px;
+}
+.section-form form input[type="submit"]{
+    background-color: blue;
+    color: #ddd;
+    display: block;
+    margin-top: 10px;
+    margin-left: 400px;
+}
+nav ul #user-info{
+    display: none;
+}
+.section-form form #Username{
+    width: 100%;
+}
+.section-form form #lastname{
+    width: 100%;
+}
+
+/* ////////////////////////////////////////////////// */
+#rememberMe {
+    width: 16px;
+    height: 16px;
+    margin: 0 5px 0 0;
+    vertical-align: middle;
+    cursor: pointer;
+}
+
+#rememberMe + label {
+    font-size: 14px;
+    cursor: pointer;
+    vertical-align: middle;
+}
+/* /////////////////////////////////////////////////////////////// */
+.products {
+    width: 90%;
+    margin: 10px auto;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.products-item {
+    width: 100%;
+    height: 550px;
+    border: 3px solid #ddd;
+    border-radius: 3%;
+    margin-bottom: 0;
+    overflow: hidden;
+}
+.products-item:hover{
+    transform: translateY(-10px);
+    border: 3px solid blue;
+    border-radius: 3%;
+}
+.products-item-img{
+    width: 100%;
+    height: 350px;
+    background-size: cover;
+    display: block;
+    margin: auto;
+    border-radius: 3%;
+}
+.products-item-img:hover{
+  transform: scale(1.1);
+}
+.poducts-item-action{
+    flex: 1;
+    text-align: right;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+}
+.products-item-desc{
+    text-align: center;
+}
+.products-item-desc h2 , .products-item-desc p{
+    margin-top: 15px;
+}
+.products-item .Add-to-cart{
+    /* display: block; */
+    margin-left: auto;
+    background-color: blue;
+    color: #fff;
+    border: 0;
+    padding: 10px 20px;
+    margin: auto;
+    margin-top: 20px;
+    font-size: 14px;
+    cursor: pointer;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.products-item .fav{
+    cursor: pointer;
+    width: 20px;
+    margin-left: 100px;
+    margin-top: -25px;
+}
+/* ///////////////////////////////////////////////////////////////////////////////// */
+#user-info {
+    display: none;
+}
+#user-info #user{
+    margin-left: -10px;
+    margin-top: -5px;
+}
+nav ul#user-info li i{
+    color: blue;
+    font-size: 20px;
+}
+nav ul#user-info li{
+    margin: 0 10px;
+    position: relative;
+
+}
+nav ul#user-info li .badge{
+    position: absolute;
+    width: 18px;
+    height: 18px;
+    /* background-color: red; */
+    color: blue;
+    text-align: center;
+    display: block;
+    border-radius: 50%;
+    top: -3px;
+    right: -18px;
+    font-size: 20px;
+    display: none;
+}
+nav ul#user-info #logout{
+    width: 20px;
+    height: 35px;
+    border: 3px solid red;
+    border-radius: 6px;
+    color: red;
+    margin-top: -8px;
+}
+nav ul#user-info #logout:hover{
+    background-color: red;
+    color: #fff;
+}
+/* //////////////////////////// */
+nav ul#user-info li a{
+    color: black;
+}
+/* //////////////////////////////////////////////// */
+.carts-products{
+    position: absolute;
+    width: 210px;
+    transform: translate(-40px,0);
+    background-color: #eaeaee;
+    top: 56px;
+    padding: 10px;
+    border: 1px solid green;
+    display: none;
+}
+.carts-products a{
+    display: block;
+    color: #000;
+    margin: 4px 0;
+    background-color: darkgreen;
+    color: #fff;
+    text-align: center;
+    text-decoration: none;
+}
+/* /////////////////////////////////////////////////////////// */
+.search-box {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    margin: 30px auto;
+    width: 85%;
+}
+
+.search-box select {
+    width: 255px;
+    height: 38px;
+    padding: 0 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.search-box input {
+    flex: 1;
+    height: 38px;
+    padding: 0 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.search-box button {
+    width: 160px;
+    height: 38px;
+    border: none;
+    border-radius: 4px;
+    background-color: #343a40;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.search-box button:hover {
+    background-color: #212529;
+}
+
+#products {
+    width: 85%;
+    margin: 30px auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}

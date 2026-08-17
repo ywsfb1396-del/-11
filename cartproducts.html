@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart Products</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/all.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <a href="index.html" class="brand">
+                <img src="img/1 (2).png" alt="Logo">
+            </a>
+            <nav>
+                <ul id="links">
+                    <li>
+                        <a href="login.html">
+                            Sign In
+                        </a>
+                    </li>
+                    <li>
+                        <a href="register.html">
+                            Sign Up
+                        </a>
+                    </li>
+                </ul>
+                <ul id="user-info">
+                    <p id="p1">
+                        Hello,
+                    </p>
+                    <li>
+                        <a href="#" id="user"></a>
+                    </li>
+                    <li class="shopping-cart">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="badge"></span>
+                        <div class="carts-products">
+                            <div></div>
+                            <a href="cartproducts.html">
+                                View All Products
+                            </a>
+                        </div>
+                    </li>
+                    <li>
+                        <a href="#" id="logout">
+                            Log out
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <div class="products"></div>
+        <div id="total-price"></div>
+        <div class="favorite-items">
+            <h2>
+                Favorite Items
+            </h2>
+            <div class="favorite-line"></div>
+            <p>
+                You have no favorite items.
+            </p>
+        </div>
+    </main>
+    <script src="js/carts.js"></script>
+    <script src="js/user.js"></script>
+</body>
+</html>
